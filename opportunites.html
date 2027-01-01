@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certifications officielles, Tests & Opportunités — OriLing</title>
+    <meta name="description" content="Portails officiels des certifications (IELTS, TOEFL, DELF/DALF, HSK, Goethe, DELE…), accompagnement à la préparation et test d’anglais gratuit EF SET." />
+    <link rel="canonical" href="https://orilinghub.com/opportunites.html" />
+    <meta name="theme-color" content="#3730a3" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fefce8'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%233730a3' stroke-width='5'/%3E%3Cpolygon points='41,23 35,35 23,41 29,29' fill='%23fb7d63'/%3E%3C/svg%3E" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://orilinghub.com/opportunites.html" />
+    <meta property="og:title" content="Certifications officielles & Opportunités — OriLing" />
+    <meta property="og:image" content="https://orilinghub.com/images/social/oriling-share-preview.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css?v=20270101b" />
+    <script src="config.js?v=20270101b" defer></script>
+    <script src="layout.js?v=20270101b" defer></script>
+    <script src="analytics.js?v=20270101b" defer></script>
+    <script src="data/catalogue.js?v=20270101b" defer></script>
+    <script src="data/challenges.js?v=20270101b" defer></script>
+    <script src="script.js?v=20270101b" defer></script>
+  </head>
+  <body data-page="opportunites">
+    <div id="oriling-header"></div>
+    <main id="main-app" class="main-app">
+      <div class="container page-wrap">
+        <div class="page-header"><span class="eyebrow">Ori<span class="accent-coral">L</span>ing Opportunities</span><h1>Certifications officielles & Passerelle Opportunités</h1><p>Deux parcours distincts : consulter les portails officiels ou demander un accompagnement pour préparer l’examen.</p></div>
+        <div class="action-row mb-md"><button type="button" class="btn btn-primary cert-jump" data-jump="cert-portals">1. Consulter les portails officiels</button><button type="button" class="btn btn-accent cert-jump" data-jump="cert-prep">2. Demander un accompagnement</button></div>
+        <h2 id="cert-portals" class="anchor-offset">1. Portails officiels par langue</h2>
+        <div class="filter-bar"><input type="search" id="filter-opp-search" placeholder="Rechercher un test, un usage…" /><select id="filter-opp-lang" aria-label="Langue"><option value="">Toutes langues</option></select></div>
+        <div id="opportunities-grid"></div>
+        <div class="fee-box soft-box" role="note"><strong>Deux types de frais, à ne pas confondre</strong><ul class="clean-list"><li>• <strong>Frais d’examen</strong> : fixés par l’organisme officiel et payés directement à celui-ci.</li><li>• <strong>Frais de préparation</strong> : fixés indépendamment par le centre spécialisé.</li></ul></div>
+        <section id="cert-prep" class="anchor-offset">
+          <h2>2. Demander un accompagnement pour la préparation</h2>
+          <form id="cert-prep-form" class="card-surface form-stack" novalidate>
+            <div class="form-grid-2">
+              <div class="field"><label for="cp-name">Nom et prénom *</label><input type="text" id="cp-name" autocomplete="name" /></div>
+              <div class="field"><label for="cp-phone">Numéro WhatsApp *</label><input type="tel" id="cp-phone" autocomplete="tel" /></div>
+              <div class="field"><label for="cp-cert">Certification visée *</label><select id="cp-cert"></select></div>
+              <div class="field"><label for="cp-level">Niveau actuel *</label><select id="cp-level"><option value="">Choisir</option><option>Débutant</option><option>Intermédiaire</option><option>Avancé</option><option>Je ne sais pas</option></select></div>
+              <div class="field"><label for="cp-city">Ville *</label><input type="text" id="cp-city" /></div>
+              <div class="field"><label for="cp-format">Format souhaité</label><select id="cp-format"><option>Indifférent</option><option>Présentiel</option><option>En ligne</option></select></div>
+              <div class="field"><label for="cp-date">Date d’examen visée (facultatif)</label><input type="text" id="cp-date" placeholder="Ex. : juin 2027" /></div>
+            </div>
+            <label class="consent-row"><input type="checkbox" id="cp-consent" /> <span>J’accepte que ces informations soient utilisées pour traiter ma demande. *</span></label>
+            <div id="cp-feedback" class="feedback-box hidden" role="status"></div>
+            <button type="submit" class="btn btn-accent btn-full">Préparer ma demande sur WhatsApp</button>
+          </form>
+        </section>
+        <div class="card-surface decor-gradient cta-banner">
+          <div><h3>Veille opportunités & bourses</h3><p class="small-muted mb-0">Rejoignez la chaîne WhatsApp Ori<span class="accent-coral">L</span>ing pour suivre les appels à candidatures.</p></div>
+          <a href="https://whatsapp.com/channel/0029VbCtlY3HwXb8VerVnt0Y" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-track="social_click" data-t-network="whatsapp_channel" data-t-location="opportunites">Rejoindre notre chaîne WhatsApp</a>
+        </div>
+        <section class="resources-block" aria-labelledby="res-title">
+          <span class="eyebrow">Ressources utiles</span><h2 id="res-title">Évaluer son niveau d’anglais</h2>
+          <div class="card-surface resource-card">
+            <div><div class="badges-row badges-left"><span class="badge badge-indigo">Service externe et indépendant</span><span class="badge badge-accent">Anglais</span></div><h3>EF SET</h3><p>EF SET permet d’évaluer votre niveau d’anglais et d’obtenir un certificat aligné sur le CECRL (délivré par EF SET).</p><p class="small-muted mb-0">Tests : <a class="inline-link" href="https://www.efset.org/fr/ef-set-50/" target="_blank" rel="noopener noreferrer">EF SET 50 min</a> · <a class="inline-link" href="https://www.efset.org/fr/4-skill/" target="_blank" rel="noopener noreferrer">EF SET 4 compétences</a></p></div>
+            <a href="https://www.efset.org/fr/" target="_blank" rel="noopener noreferrer" class="btn btn-accent" data-track="ef_set_click" data-t-target="ef_set_home" data-t-location="opportunites">Passer le test gratuitement</a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <div id="oriling-footer"></div>
+  </body>
+</html>

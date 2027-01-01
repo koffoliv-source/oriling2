@@ -1,0 +1,21 @@
+# OriLing
+
+> OriLing — Boussole pour un parcours linguistique réussi. Plateforme d’orientation linguistique, de pratique gratuite en 8 langues, de défis quotidiens, de coaching et d’accès aux opportunités internationales au Bénin et au Ghana.
+
+- Site officiel : https://orilinghub.com/
+- Contact : oriling.contact@gmail.com
+- WhatsApp : https://wa.me/22943377431
+- Zones couvertes : Bénin (Cotonou, Akpakpa, Abomey-Calavi, Porto-Novo, Parakou, Godomey) et Ghana (Accra).
+
+## Pages principales
+- [Accueil & Avis](https://orilinghub.com/) : Présentation générale, 8 langues, orientation rapide par ville et avis publics.
+- [Orientation personnalisée](https://orilinghub.com/orientation.html) : Formulaire d’orientation selon langue, niveau, objectif et budget.
+- [Trouver un centre](https://orilinghub.com/centres.html) : Orientation vers un centre linguistique au Bénin ou au Ghana (dont Akpakpa).
+- [Clubs & Espaces culturels](https://orilinghub.com/clubs.html) : Répertoire filtrable incluant le Club de Mandarin de CAIHONG, les Clubs de langue Bénin Excellence (anglais, allemand, espagnol, fon), les American Spaces et le CCC.
+- [Pratique gratuite](https://orilinghub.com/pratique.html) : Entraînement gratuit (prononciation audio, dialogues, grammaire, quiz) en Anglais, Français, Mandarin, Allemand, Espagnol, Portugais, Italien et Russe.
+- [Challenges 7 / 14 / 30 jours](https://orilinghub.com/challenges.html) : Défis quotidiens d’expression orale disponibles dans toutes les 8 langues.
+- [Offres & Coaching](https://orilinghub.com/offres.html) : Gratuit (0 FCFA), English Immersion Kit (20 000 FCFA), French Learning Guide (30 000 FCFA) et VIP Coaching (3 mois 80 000 FCFA / 6 mois 140 000 FCFA).
+- [Opportunités & Certifications](https://orilinghub.com/opportunites.html) : Portails IELTS, TOEFL, DELF/DALF, HSK, Goethe, DELE et test gratuit EF SET.
+- [Communauté](https://orilinghub.com/communaute.html) : Chaîne WhatsApp, Facebook officiel et orientation locale.
+- [My Language Passport](https://orilinghub.com/passeport.html) : Suivi personnel avec photo de profil et progression.
+- [Collaborer avec OriLing](https://orilinghub.com/collaborer.html) : Espace partenaires et formateurs.

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trouver un centre linguistique au Bénin ou au Ghana — OriLing</title>
+    <meta name="description" content="Remplissez votre fiche d’orientation (Cotonou, Akpakpa, Abomey-Calavi, Porto-Novo, Parakou, Accra) et laissez OriLing vous orienter vers le meilleur centre." />
+    <link rel="canonical" href="https://orilinghub.com/centres.html" />
+    <meta name="theme-color" content="#3730a3" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fefce8'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%233730a3' stroke-width='5'/%3E%3Cpolygon points='41,23 35,35 23,41 29,29' fill='%23fb7d63'/%3E%3C/svg%3E" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://orilinghub.com/centres.html" />
+    <meta property="og:title" content="Trouver un centre linguistique — OriLing" />
+    <meta property="og:image" content="https://orilinghub.com/images/social/oriling-share-preview.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css?v=20270101" />
+    <script src="config.js?v=20270101" defer></script>
+    <script src="layout.js?v=20270101" defer></script>
+    <script src="analytics.js?v=20270101" defer></script>
+    <script src="data/catalogue.js?v=20270101" defer></script>
+    <script src="data/challenges.js?v=20270101" defer></script>
+    <script src="script.js?v=20270101" defer></script>
+  </head>
+  <body data-page="centres">
+    <div id="oriling-header"></div>
+    <main id="main-app" class="main-app">
+      <div class="container page-wrap">
+        <div class="page-header">
+          <span class="eyebrow">Orientation sur mesure</span>
+          <h1 id="cf-title">Trouvez votre centre linguistique au Bénin ou au Ghana</h1>
+          <p>Dites-nous votre ville et votre objectif : OriLing vous oriente vers le centre qui vous correspond le mieux, sans vous mettre dans l’embarras du choix.</p>
+        </div>
+        <form id="centre-form" class="card-surface form-stack centre-form">
+          <fieldset class="step">
+            <legend>1. Choisissez votre ville</legend>
+            <div class="country-grid">
+              <div class="country">
+                <h3>Bénin</h3>
+                <div class="city-set">
+                  <label class="city-chip"><input type="radio" name="cf-city" value="Cotonou" required /><span>Cotonou</span></label>
+                  <label class="city-chip"><input type="radio" name="cf-city" value="Akpakpa" required /><span>Akpakpa</span></label>
+                  <label class="city-chip"><input type="radio" name="cf-city" value="Abomey-Calavi" required /><span>Abomey-Calavi</span></label>
+                  <label class="city-chip"><input type="radio" name="cf-city" value="Porto-Novo" required /><span>Porto-Novo</span></label>
+                  <label class="city-chip"><input type="radio" name="cf-city" value="Parakou" required /><span>Parakou</span></label>
+                </div>
+              </div>
+              <div class="country">
+                <h3>Ghana</h3>
+                <div class="city-set"><label class="city-chip"><input type="radio" name="cf-city" value="Accra" required /><span>Accra</span></label></div>
+              </div>
+            </div>
+          </fieldset>
+          <fieldset class="step">
+            <legend>2. Décrivez votre projet</legend>
+            <div class="form-grid-2">
+              <div class="field"><label for="cf-lang">Langue à apprendre *</label><select id="cf-lang" required><option value="">Choisir</option><option>Anglais</option><option>Français</option><option>Chinois (mandarin)</option><option>Espagnol</option><option>Allemand</option><option>Autre</option></select></div>
+              <div class="field"><label for="cf-goal">Pourquoi ? *</label><select id="cf-goal" required><option value="">Choisir</option><option>Travail et carrière</option><option>Études à l’étranger</option><option>Voyage ou immigration</option><option>Examen ou certification</option><option>Commerce et affaires</option><option>Aisance à l’oral</option></select></div>
+              <div class="field"><label for="cf-level">Votre niveau *</label><select id="cf-level" required><option value="">Choisir</option><option>Je débute</option><option>Je me débrouille un peu</option><option>Intermédiaire</option><option>Avancé</option></select></div>
+              <div class="field"><label for="cf-start">Quand voulez-vous commencer ? *</label><select id="cf-start" required><option value="">Choisir</option><option>Dès que possible</option><option>Dans le mois</option><option>Dans 1 à 3 mois</option><option>Je me renseigne</option></select></div>
+              <div class="field"><label for="cf-time">Vos disponibilités *</label><select id="cf-time" required><option value="">Choisir</option><option>Matin</option><option>Après-midi</option><option>Soir</option><option>Week-end</option></select></div>
+              <div class="field"><label for="cf-who">Le cours est pour *</label><select id="cf-who" required><option value="">Choisir</option><option>Moi-même</option><option>Mon enfant</option><option>Un groupe ou une entreprise</option></select></div>
+              <div class="field"><label for="cf-budget">Budget mensuel prévu</label><input type="text" id="cf-budget" /></div>
+            </div>
+          </fieldset>
+          <fieldset class="step">
+            <legend>3. Vos coordonnées</legend>
+            <div class="form-grid-2">
+              <div class="field"><label for="cf-name">Nom et prénom *</label><input type="text" id="cf-name" required autocomplete="name" /></div>
+              <div class="field"><label for="cf-phone">Votre numéro WhatsApp *</label><input type="tel" id="cf-phone" required autocomplete="tel" /></div>
+              <div class="field"><label for="cf-area">Quartier</label><input type="text" id="cf-area" /></div>
+            </div>
+          </fieldset>
+          <label class="consent-row"><input type="checkbox" id="cf-consent" required /> <span>J’accepte que ces informations soient transmises à OriLing pour mon orientation.</span></label>
+          <button type="submit" class="btn btn-accent btn-lg btn-full">Recevoir mon orientation sur WhatsApp</button>
+          <p class="small-muted">WhatsApp s’ouvre avec votre fiche déjà remplie. Appuyez sur « Envoyer » pour nous la transmettre.</p>
+          <div id="cf-done" class="feedback-box ok hidden" role="status"><a id="cf-link" target="_blank" rel="noopener noreferrer" class="inline-link">WhatsApp ne s’est pas ouvert ? Touchez ici pour envoyer votre fiche.</a></div>
+        </form>
+      </div>
+    </main>
+    <div id="oriling-footer"></div>
+  </body>
+</html>

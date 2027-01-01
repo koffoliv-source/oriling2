@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collaborer avec OriLing — Partenariats</title>
+    <meta name="description" content="Centres linguistiques, clubs de langues, associations, enseignants ou institutions : proposez un partenariat à OriLing." />
+    <link rel="canonical" href="https://orilinghub.com/collaborer.html" />
+    <meta name="theme-color" content="#3730a3" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fefce8'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%233730a3' stroke-width='5'/%3E%3Cpolygon points='41,23 35,35 23,41 29,29' fill='%23fb7d63'/%3E%3C/svg%3E" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://orilinghub.com/collaborer.html" />
+    <meta property="og:title" content="Collaborer avec OriLing — Partenariats" />
+    <meta property="og:image" content="https://orilinghub.com/images/social/oriling-share-preview.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css?v=20270101" />
+    <script src="config.js?v=20270101" defer></script>
+    <script src="layout.js?v=20270101" defer></script>
+    <script src="analytics.js?v=20270101" defer></script>
+    <script src="data/catalogue.js?v=20270101" defer></script>
+    <script src="data/challenges.js?v=20270101" defer></script>
+    <script src="script.js?v=20270101" defer></script>
+  </head>
+  <body data-page="collaborer">
+    <div id="oriling-header"></div>
+    <main id="main-app" class="main-app">
+      <div class="container page-wrap">
+        <div class="page-header"><span class="eyebrow">Partenariats</span><h1>Collaborer avec Ori<span class="accent-coral">L</span>ing</h1><p>Vous représentez un centre linguistique, un club, une association, un établissement ou vous êtes formateur indépendant ? Présentez-nous votre proposition.</p></div>
+        <div class="grid-orientation">
+          <form id="collab-form" class="card-surface form-stack" novalidate>
+            <h2>Formulaire de collaboration</h2>
+            <div class="form-grid-2">
+              <div class="field"><label for="collab-name">Nom et prénom *</label><input type="text" id="collab-name" autocomplete="name" required /></div>
+              <div class="field"><label for="collab-email">Adresse e-mail *</label><input type="email" id="collab-email" autocomplete="email" required /></div>
+              <div class="field"><label for="collab-phone">Téléphone / WhatsApp *</label><input type="tel" id="collab-phone" autocomplete="tel" required /></div>
+              <div class="field"><label for="collab-org">Nom de l’organisation *</label><input type="text" id="collab-org" required /></div>
+              <div class="field"><label for="collab-type">Type de structure *</label><select id="collab-type" required><option value="">Choisir</option><option>Centre linguistique</option><option>Club de langues</option><option>Association</option><option>Établissement d’enseignement</option><option>Enseignant ou formateur indépendant</option><option>Ambassadeur / apporteur de contacts</option><option>Institution</option><option>Autre partenaire</option></select></div>
+              <div class="field"><label for="collab-country">Pays *</label><input type="text" id="collab-country" list="collab-country-list" required /><datalist id="collab-country-list"><option value="Bénin"></option><option value="Ghana"></option></datalist></div>
+              <div class="field"><label for="collab-city">Ville *</label><input type="text" id="collab-city" required /></div>
+              <div class="field"><label for="collab-langs">Langues concernées *</label><input type="text" id="collab-langs" placeholder="Ex. : anglais, français…" required /></div>
+              <div class="field"><label for="collab-web">Site web ou réseaux sociaux</label><input type="text" id="collab-web" placeholder="https://…" /></div>
+              <div class="field"><label for="collab-kind">Type de collaboration *</label><select id="collab-kind" required><option value="">Choisir</option><option>Faire référencer ma structure</option><option>Partenariat avec OriLing</option><option>Intervention comme enseignant ou formateur</option><option>Devenir ambassadeur / apporteur de contacts</option><option>Autre proposition</option></select></div>
+            </div>
+            <div class="field"><label for="collab-message">Message ou présentation de la proposition *</label><textarea id="collab-message" rows="5" required></textarea></div>
+            <input type="text" id="collab-honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <label class="consent-row"><input type="checkbox" id="collab-consent" /> <span>J’accepte que ces informations soient utilisées par Ori<span class="accent-coral">L</span>ing pour traiter ma demande. *</span></label>
+            <div id="collab-feedback" class="feedback-box hidden" role="status"></div>
+            <button type="submit" class="btn btn-accent btn-lg btn-full" id="collab-submit">Envoyer ma demande de collaboration</button>
+          </form>
+          <aside class="card-surface decor-gradient">
+            <h3>Contact officiel</h3><p class="small-muted">Pour toute demande de collaboration :</p>
+            <a href="mailto:oriling.contact@gmail.com" class="btn btn-primary btn-full">oriling.contact@gmail.com</a>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <div id="oriling-footer"></div>
+  </body>
+</html>

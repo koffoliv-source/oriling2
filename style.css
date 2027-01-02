@@ -1579,4 +1579,70 @@ body.drawer-open { overflow: hidden; }
 .star-btn.active { background: #fef3c7; border-color: #f59e0b; color: #b45309; font-weight: 700; }
 .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 #passport-avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
-.progress-bar-outer, .scroll-progress-bar, .partners-marquee-section, #community-partners-grid, div:has(> #stat-partners-count) { display: none !important; }
+/* Correctifs finaux Multi-Pages 6 pôles + Pancartes Héro avec photos */
+.scroll-progress-track, .scroll-progress-bar, #community-partners-grid, div:has(> #stat-partners-count) { display: none !important; }
+.text-left { text-align: left !important; margin-inline: 0 !important; }
+.mt-xl { margin-top: 2.5rem; }
+
+.main-app .page-header {
+  position: relative;
+  overflow: hidden;
+  max-width: none;
+  min-height: 290px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background: var(--deep);
+  border-radius: 30px;
+  padding: clamp(1.75rem, 5vw, 3.25rem);
+  margin-bottom: 2.5rem;
+  box-shadow: var(--shadow-hover);
+  isolation: isolate;
+}
+.main-app .page-header > :is(h1, p, span):not(.glyphs) { max-width: 54%; position: relative; z-index: 3; }
+.main-app .page-header h1 { color: #fff; font-size: clamp(1.6rem, 3.5vw, 2.55rem); text-shadow: 0 2px 14px rgba(8, 2, 35, 0.55); }
+.main-app .page-header p { color: #f0edff; margin-bottom: 0; font-weight: 500; text-shadow: 0 1px 10px rgba(8, 2, 35, 0.75); }
+.main-app .page-header .eyebrow { color: #ff9a57; }
+.main-app .page-header::before {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0; right: 0;
+  width: 44%;
+  background: url(images/hero/oriling-home-hero.jpg) 50% 28% / cover;
+  border-radius: 160px 0 0 160px;
+  box-shadow: -26px 0 44px -18px rgba(8, 2, 35, 0.75);
+  z-index: 0;
+}
+body[data-page='clubs'] .page-header::before { background: url(images/hero/oriling-club.jpg) center / cover; }
+body[data-page='pratique'] .page-header::before { background: url(images/hero/oriling-pratique.jpg) center / cover; }
+body[data-page='offres'] .page-header::before { background: url(images/hero/oriling-coach.jpg) center / cover; }
+body[data-page='passeport'] .page-header::before { background: url(images/social/oriling-partage.jpg) center / cover; }
+.main-app .page-header > .ring {
+  position: absolute;
+  width: 230px; height: 230px;
+  right: -70px; top: -90px;
+  border-radius: 50%;
+  border: 34px solid rgba(255, 255, 255, 0.35);
+  z-index: 1;
+  pointer-events: none;
+  animation: float 7s ease-in-out infinite;
+}
+.main-app .page-header > .glyphs { position: absolute; inset: 0; z-index: 2; }
+@media (max-width: 759px) {
+  .main-app .page-header { min-height: 350px; justify-content: flex-end; padding: 1.5rem; }
+  .main-app .page-header::before { inset: 0; width: auto; border-radius: inherit; box-shadow: none; z-index: -2; }
+  .main-app .page-header::after {
+    content: ''; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(180deg, rgba(18, 6, 63, 0.08) 18%, rgba(18, 6, 63, 0.76) 56%, rgba(18, 6, 63, 0.96) 100%);
+  }
+  .main-app .page-header > :is(h1, p, span):not(.glyphs) { max-width: 100%; }
+  .main-app .page-header > .glyphs b { display: none; }
+  .main-app .page-header > .ring { width: 165px; height: 165px; right: -55px; top: -60px; border-width: 24px; }
+}
+
+.assistant-quick { display: flex; flex-wrap: wrap; gap: 0.35rem; padding: 0.55rem 0.7rem 0; background: var(--bg-elevated); border-top: 1px solid var(--border); }
+.ori-chip { border: 1px solid var(--border-strong); background: var(--bg-surface); color: var(--indigo); border-radius: 999px; padding: 0.25rem 0.65rem; font-size: 0.72rem; font-weight: 600; cursor: pointer; }
+.ori-chip:hover { background: var(--bg-soft-tint); }
+.photo-upload-wrap { display: flex; align-items: center; gap: 0.85rem; }
+#au-photo-preview img, #passport-avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; display: block; }

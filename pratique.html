@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studio de pratique orale gratuite en 8 langues : OriLing</title>
+    <meta
+      name="description"
+      content="Entraînez-vous à parler gratuitement en anglais, français, mandarin, allemand, espagnol, portugais, italien et russe : audio, prononciation, quiz et défis 7, 14, 30 jours."
+    />
+    <link rel="canonical" href="https://orilinghub.com/pratique.html" />
+    <meta name="theme-color" content="#2a0f7a" />
+    <meta name="author" content="OriLing" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%232a0f7a' d='M24 3a21 21 0 1 1-10.6 39.1L3.5 45l3.2-9.3A21 21 0 0 1 24 3Z'/%3E%3Ccircle cx='24' cy='24' r='14' fill='%23fff'/%3E%3Cpath fill='%23f4640c' d='M36 12 13 21.500l9 4.500 4.500 9Z'/%3E%3Cpath fill='%23c94f04' d='M36 12 22 26l4.500 9Z'/%3E%3C/svg%3E"
+    />
+
+    <!-- Partage Réseaux Sociaux -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OriLing" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="https://orilinghub.com/pratique.html" />
+    <meta property="og:title" content="Studio de pratique orale gratuite en 8 langues : OriLing" />
+    <meta
+      property="og:description"
+      content="Parlez enfin avec assurance : écoutez des modèles natifs, répétez, testez-vous et relevez le défi 30 jours sans débourser un franc."
+    />
+    <meta property="og:image" content="https://orilinghub.com/images/social/oriling-partage.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Studio de pratique orale gratuite : OriLing" />
+    <meta name="twitter:description" content="Entraînement oral gratuit, prononciation, dialogues et défis en 8 langues." />
+    <meta name="twitter:image" content="https://orilinghub.com/images/social/oriling-partage.jpg" />
+
+    <!-- Données structurées SEO & IA -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Course",
+        "name": "Studio de Pratique Orale Gratuite en 8 Langues",
+        "description": "Modules d'entraînement à l'expression orale, phonétique, dialogues thématiques et défis 30 jours en 8 langues étrangères.",
+        "provider": {
+          "@type": "EducationalOrganization",
+          "name": "OriLing",
+          "url": "https://orilinghub.com/"
+        },
+        "isAccessibleForFree": true,
+        "inLanguage": ["fr", "en", "zh", "de", "es", "pt", "it", "ru"]
+      }
+    </script>
+
+    <!-- Polices & Stylesheets -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=20270102c" />
+
+    <!-- Scripts fonctionnels avec defer -->
+    <script src="config.js?v=20270102c" defer></script>
+    <script src="analytics.js?v=20270102c" defer></script>
+    <script src="data/catalogue.js?v=20270102c" defer></script>
+    <script src="data/practice.js?v=20270102c" defer></script>
+    <script src="data/challenges.js?v=20270102c" defer></script>
+    <script src="pratique.js?v=20270102c" defer></script>
+    <script src="bilan.js?v=20270102c" defer></script>
+    <script src="script.js?v=20270102c" defer></script>
+    <script src="i18n.js?v=20270102c" defer></script>
+    <script src="fx.js?v=20270102c" defer></script>
+  </head>
+  <body data-page="pratique">
+    <noscript>
+      <div class="noscript-banner">
+        OriLing nécessite JavaScript pour afficher les enregistrements audio et exercices. Contact : oriling.contact@gmail.com
+      </div>
+    </noscript>
+
+    <!-- ================= EN-TÊTE PRINCIPAL ================= -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-logo" aria-label="OriLing Accueil">
+          <svg class="brand-mark" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">
+            <path fill="#2a0f7a" d="M24 3a21 21 0 1 1-10.6 39.1L3.5 45l3.2-9.3A21 21 0 0 1 24 3Z"/>
+            <circle cx="24" cy="24" r="14" fill="#fff"/>
+            <path fill="#f4640c" d="M36 12 13 21.500l9 4.500 4.500 9Z"/>
+            <path fill="#c94f04" d="M36 12 22 26l4.500 9Z"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-wordmark">ori<span class="accent-coral">L</span>ing</span>
+            <span class="brand-tag">Orientation linguistique</span>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navigation principale">
+          <a href="index.html" class="nav-item">Accueil</a>
+          <a href="centres.html" class="nav-item">Trouver un centre</a>
+          <a href="clubs.html" class="nav-item">Clubs de langues</a>
+          <a href="pratique.html" class="nav-item active">Pratique gratuite</a>
+          <a href="offres.html" class="nav-item">Offres & Coaching</a>
+          <a href="passeport.html" class="nav-item nav-item-cta">Mon Passeport</a>
+        </nav>
+
+        <div class="header-controls">
+          <button
+            type="button"
+            class="icon-toggle-btn"
+            id="theme-toggle-btn"
+            aria-label="Basculer thème clair ou sombre"
+            title="Mode clair / sombre"
+          >
+            <span class="theme-icon-sun" aria-hidden="true">
+              <svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2m-7.07-15.07 1.41 1.41m12.73 12.73 1.41 1.41M2 12h2m16 0h2m-15.07 7.07 1.41-1.41m12.73-12.73 1.41-1.41"/></svg>
+            </span>
+            <span class="theme-icon-moon hidden" aria-hidden="true">
+              <svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+            </span>
+          </button>
+
+          <div class="lang-toggle" role="group" aria-label="Langue d'interface">
+            <button type="button" class="lang-btn active" data-ui-lang="fr">FR</button>
+            <button type="button" class="lang-btn" data-ui-lang="en">EN</button>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-sm" id="auth-header-btn" aria-label="Mon profil">Mon profil</button>
+          <button
+            type="button"
+            class="mobile-toggle-btn"
+            id="mobile-toggle-btn"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Ouvrir le menu"
+          >
+            <svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation mobile basse -->
+    <nav class="tabbar" aria-label="Accès rapide mobile">
+      <a href="index.html"><svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Accueil</span></a>
+      <a href="centres.html"><svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></svg><span>Centres</span></a>
+      <a href="pratique.html" class="on"><svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19v3M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/></svg><span>Pratique</span></a>
+      <a href="passeport.html"><svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2"/><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></svg><span>Passeport</span></a>
+      <button type="button" id="tab-menu"><svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h16"/></svg><span>Menu</span></button>
+    </nav>
+
+    <!-- Volet Menu mobile latéral -->
+    <div class="drawer-scrim" id="drawer-scrim"></div>
+    <div class="mobile-drawer hidden" id="mobile-drawer" aria-label="Menu principal">
+      <div class="drawer-head">
+        <strong>Menu OriLing</strong>
+        <button type="button" class="drawer-close" aria-label="Fermer le menu"><svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <a href="index.html" class="mobile-nav-item"><svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Accueil</span></a>
+      <a href="centres.html" class="mobile-nav-item"><svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></svg><span>Trouver un centre</span></a>
+      <a href="clubs.html" class="mobile-nav-item"><svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18v-7M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949zM14 18v-7M18 18v-7M3 22h18M6 18v-7"/></svg><span>Clubs & Espaces culturels</span></a>
+      <a href="pratique.html" class="mobile-nav-item active"><svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19v3M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/></svg><span>Pratique gratuite (8 langues)</span></a>
+      <a href="offres.html" class="mobile-nav-item"><svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3 8 9l4 13 4-13-2.5-6M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3zM2 9h20"/></svg><span>Offres, Coaching & Examens</span></a>
+      <a href="passeport.html" class="mobile-nav-item mobile-nav-cta"><svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2"/><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></svg><span>Mon Passeport</span></a>
+      <button type="button" class="btn btn-primary btn-full" id="auth-mobile-btn">Mon profil</button>
+    </div>
+
+    <!-- ================= CONTENU DU STUDIO DE PRATIQUE ================= -->
+    <main id="main-app" class="main-app">
+      <div class="container page-wrap">
+        <!-- PANCARTE HÉRO ÉLÉGANTE AVEC IMAGES & ORNEMENTS -->
+        <div class="page-header" data-reveal="up">
+          <span class="eyebrow">Studio oral 100% gratuit</span>
+          <h1>Parlez avec confiance : entraînez-vous chaque jour dans 8 langues</h1>
+          <p>
+            La fluidité orale s’acquiert par la pratique régulière. Écoutez des modèles clairs, répétez à voix haute, testez-vous et relevez nos défis sans débourser un franc.
+          </p>
+
+          <!-- 8 Symboles linguistiques et anneau flottant -->
+          <div class="glyphs" aria-hidden="true">
+            <b style="--x:6%;--y:15%;">EN</b>
+            <b style="--x:28%;--y:12%;">FR</b>
+            <b style="--x:54%;--y:18%;">中文</b>
+            <b style="--x:82%;--y:15%;">DE</b>
+            <b style="--x:12%;--y:78%;">ES</b>
+            <b style="--x:38%;--y:82%;">PT</b>
+            <b style="--x:64%;--y:76%;">IT</b>
+            <b style="--x:86%;--y:80%;">RU</b>
+          </div>
+          <div class="ring" aria-hidden="true"></div>
+        </div>
+
+        <!-- 1. CONFIGURATION DU PARCOURS D'ENTRAÎNEMENT -->
+        <section class="card-surface decor-gradient mb-lg" data-reveal="up">
+          <div class="section-head mb-md text-left">
+            <span class="eyebrow">Personnalisation</span>
+            <h2 class="card-sub-heading">Configurez votre séance du jour</h2>
+          </div>
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="pr-lang-select">Langue que vous pratiquez</label>
+              <select id="pr-lang-select">
+                <option value="Anglais">Anglais</option>
+                <option value="Français">Français</option>
+                <option value="Mandarin">Mandarin (Chinois)</option>
+                <option value="Allemand">Allemand</option>
+                <option value="Espagnol">Espagnol</option>
+                <option value="Portugais">Portugais</option>
+                <option value="Italien">Italien</option>
+                <option value="Russe">Russe</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="pr-level-select">Votre niveau</label>
+              <select id="pr-level-select">
+                <option value="debutant">Débutant (bases essentielles)</option>
+                <option value="intermediaire">Intermédiaire (fluidité & échange)</option>
+                <option value="avance">Avancé (nuances & débat)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="pr-goal-select">Votre objectif immédiat</label>
+              <select id="pr-goal-select">
+                <option>Aisance à l'oral et conversation</option>
+                <option>Voyage et séjour à l'étranger</option>
+                <option>Études universitaires / Bourse</option>
+                <option>Carrière et travail international</option>
+                <option>Commerce et développement d'activité</option>
+                <option>Passion personnelle pour les langues</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="pr-skill-select">Type d'exercice oral</label>
+              <select id="pr-skill-select">
+                <option value="prononciation">Prononciation (écouter, ralentir, répéter)</option>
+                <option value="themes">Vocabulaire thématique du quotidien</option>
+                <option value="dialogues">Dialogues et mises en situation</option>
+                <option value="quiz">Quiz interactif de connaissances</option>
+                <option value="vocabulaire">Mots & expressions clés</option>
+                <option value="grammaire">Règles d'action & grammaire orale</option>
+                <option value="comprehension_ecrite">Compréhension écrite courte</option>
+                <option value="comprehension_orale">Compréhension orale (dialogues)</option>
+                <option value="expression_ecrite">Expression écrite dans mon Passeport</option>
+                <option value="expression_orale">Production orale libre</option>
+                <option value="defis">Défis structurés (7 / 14 / 30 jours)</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <!-- ESPACE DE TRAVAIL INTERACTIF (INJECTÉ PAR PRATIQUE.JS) -->
+        <div id="practice-workspace" class="mb-xl">
+          <!-- Les exercices, lecteurs audio et boutons d'enregistrement s'insèrent ici -->
+        </div>
+
+        <!-- 2. SECTION SPEAKING CHALLENGE (7 / 14 / 30 JOURS) -->
+        <section class="section-block" id="defis">
+          <div class="section-head" data-reveal="up">
+            <span class="eyebrow">Défis oraux guidés</span>
+            <h2>Speaking Challenge : 1 sujet par jour pour débloquer votre oral</h2>
+            <p class="small-muted">
+              Prenez 1 à 2 minutes chaque jour pour vous exprimer sur un thème concret. Relevez le défi pour renforcer votre confiance pas à pas.
+            </p>
+          </div>
+
+          <div class="card-surface decor-gradient mb-md">
+            <div class="field">
+              <label for="challenge-lang-select">Langue pour votre défi</label>
+              <select id="challenge-lang-select">
+                <option value="Anglais">Anglais</option>
+                <option value="Français">Français</option>
+                <option value="Mandarin">Mandarin</option>
+                <option value="Allemand">Allemand</option>
+                <option value="Espagnol">Espagnol</option>
+                <option value="Portugais">Portugais</option>
+                <option value="Italien">Italien</option>
+                <option value="Russe">Russe</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="program-selector-row">
+            <div class="pill-tabs" id="challenge-duration-tabs">
+              <button type="button" class="tab-pill" data-duration="7">Défi 7 jours</button>
+              <button type="button" class="tab-pill" data-duration="14">Défi 14 jours</button>
+              <button type="button" class="tab-pill active" data-duration="30">Défi 30 jours</button>
+            </div>
+            <div>Progression : <strong id="challenge-progress-label">0 / 30 jours</strong></div>
+          </div>
+
+          <!-- Jauge de progression interne au défi -->
+          <div class="progress-bar-outer"><div class="progress-bar-inner" id="challenge-progress-bar"></div></div>
+
+          <div class="grid-challenge-layout mb-xl">
+            <div class="card-surface">
+              <h3>Jours du défi</h3>
+              <div id="challenge-days-grid" class="days-grid"></div>
+            </div>
+            <div class="card-surface" id="challenge-day-detail">
+              <!-- Consigne, expressions utiles et modèle de discours injectés ici -->
+            </div>
+          </div>
+
+          <!-- Auto-évaluation vidéo locale -->
+          <div class="video-workspace" id="video-submission-zone">
+            <div class="grid-2">
+              <form id="video-submit-form" class="card-surface form-stack">
+                <div class="card-top-row">
+                  <span class="badge badge-accent">Auto-évaluation vidéo</span>
+                  <span class="small-muted">Fichier stocké localement</span>
+                </div>
+                <h3>Enregistrer une vidéo pour mesurer vos progrès</h3>
+                <p class="small-muted">
+                  Votre vidéo reste enregistrée dans votre navigateur : personne d’autre ne peut la visionner sans votre accord.
+                </p>
+                <div class="field">
+                  <label for="video-day-select">Jour correspondant</label>
+                  <select id="video-day-select"></select>
+                </div>
+                <div class="drop-zone" id="video-drop-zone">
+                  <input type="file" id="video-file-input" accept="video/*" class="hidden-file-input" />
+                  <p><strong>Glissez votre vidéo ici</strong> ou</p>
+                  <button type="button" class="btn btn-outline btn-sm" id="video-pick-btn">Sélectionner un fichier vidéo</button>
+                  <p class="small-muted" id="video-file-name">Aucun fichier sélectionné</p>
+                </div>
+                <div id="video-preview-container" class="video-preview-wrap hidden">
+                  <video id="video-preview-player" controls playsinline></video>
+                </div>
+                <div class="field">
+                  <label for="video-comment">Vos remarques personnelles sur votre prestation</label>
+                  <textarea id="video-comment" rows="2" placeholder="Ex. : débit correct, hésitations sur les verbes au passé…"></textarea>
+                </div>
+                <div id="video-feedback" class="feedback-box hidden"></div>
+                <button type="submit" class="btn btn-accent btn-full">Sauvegarder dans mon historique local</button>
+              </form>
+
+              <div class="card-surface">
+                <div class="card-top-row">
+                  <h3>Mon historique vidéo</h3>
+                  <span class="badge badge-indigo" id="video-count-badge">0 vidéo(s)</span>
+                </div>
+                <div id="video-history-list" class="video-history-stack"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. PASSERELLE VERS LES PRODUITS INTENSIFS PRACTICE PLUS -->
+        <section class="section-block">
+          <div class="card-surface decor-gradient plus-strip" data-reveal="up">
+            <div>
+              <span class="badge badge-indigo mb-xs">Programmes approfondis</span>
+              <h3>PRACTICE PLUS : deux kits numériques structurés</h3>
+              <p class="small-muted mb-0">
+                Vous voulez un cadre complet ? Découvrez l’<strong>English Immersion Kit</strong> (20 000 FCFA pour 90 jours d’immersion) et le <strong>French Learning Guide</strong> (30 000 FCFA pour les anglophones).
+              </p>
+            </div>
+            <a href="offres.html#practice-plus" class="btn btn-accent btn-sm">Découvrir les kits numériques</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- ================= PIED DE PAGE ================= -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <span class="footer-brand">
+            <svg class="brand-mark" width="44" height="44" viewBox="0 0 48 48" aria-hidden="true">
+              <path fill="#2a0f7a" d="M24 3a21 21 0 1 1-10.6 39.1L3.5 45l3.2-9.3A21 21 0 0 1 24 3Z"/>
+              <circle cx="24" cy="24" r="14" fill="#fff"/>
+              <path fill="#f4640c" d="M36 12 13 21.500l9 4.500 4.500 9Z"/>
+              <path fill="#c94f04" d="M36 12 22 26l4.500 9Z"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-wordmark footer-logo">ori<span class="accent-coral">L</span>ing</span>
+              <span class="brand-tag">Orientation linguistique</span>
+            </span>
+          </span>
+          <p class="footer-note">Boussole pour un parcours linguistique réussi.</p>
+          <p class="footer-sub">Plus de 500 personnes orientées avec succès — Bénin, Ghana & Afrique de l’Ouest.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact direct & Réseaux</h4>
+          <a href="mailto:oriling.contact@gmail.com">oriling.contact@gmail.com</a>
+          <a href="https://wa.me/22943377431" target="_blank" rel="noopener noreferrer">WhatsApp officiel : +229 43 37 74 31</a>
+          <a href="https://whatsapp.com/channel/0029VbCtlY3HwXb8VerVnt0Y" target="_blank" rel="noopener noreferrer">Rejoindre la chaîne WhatsApp</a>
+          <a href="https://www.facebook.com/profile.php?id=61591457047743" target="_blank" rel="noopener noreferrer">Suivre OriLing sur Facebook</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Accès & Informations</h4>
+          <a href="centres.html">Trouver un centre</a>
+          <a href="clubs.html">Clubs de langues</a>
+          <a href="pratique.html">Pratique gratuite</a>
+          <a href="offres.html">Offres & Coaching</a>
+          <a href="passeport.html#collaborer">Devenir partenaire</a>
+          <button type="button" class="footer-link-btn" id="open-legal-modal">Mentions légales & Confidentialité</button>
+          <button type="button" class="footer-link-btn" id="open-global-report">Signaler une erreur sur le site</button>
+          <div class="lang-toggle mt-xs">
+            <button type="button" class="lang-btn active" data-ui-lang="fr">Français</button>
+            <button type="button" class="lang-btn" data-ui-lang="en">English</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="current-year"></span> OriLing — Boussole pour un parcours linguistique réussi. Tous droits réservés.
+      </div>
+    </footer>
+
+    <!-- ASSISTANT LINGUISTIQUE ORI -->
+    <div class="assistant-wrapper">
+      <button type="button" id="assistant-toggle" class="assistant-fab" aria-label="Discuter avec l'assistant Ori">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f4640c" stroke-width="2.3" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <polygon points="15 9 13 13 9 15 11 11 15 9" fill="#f4640c"></polygon>
+        </svg>
+        <span>Ori, votre assistant linguistique</span>
+      </button>
+
+      <div id="assistant-box" class="assistant-box hidden" role="dialog" aria-label="Assistant linguistique Ori">
+        <div class="assistant-header">
+          <div class="assistant-title-wrap">
+            <span class="ori-avatar-neutral">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2a0f7a" stroke-width="2.2">
+                <circle cx="12" cy="12" r="9"></circle>
+                <polygon points="15 9 13 13 9 15 11 11 15 9" fill="#f4640c" stroke="#f4640c"></polygon>
+              </svg>
+            </span>
+            <div>
+              <strong>Ori, assistant linguistique</strong>
+              <div id="assistant-quota" class="assistant-sub">10/10 échanges restants</div>
+            </div>
+          </div>
+          <button type="button" id="assistant-close" class="icon-btn-white" aria-label="Fermer l’assistant">
+            <svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <div id="assistant-messages" class="assistant-messages"></div>
+
+        <div class="assistant-quick" id="assistant-quick">
+          <button type="button" class="ori-chip" data-ori-q="Pratique gratuite">Pratique 8 langues</button>
+          <button type="button" class="ori-chip" data-ori-q="Défis 30 jours">Défis 30 jours</button>
+          <button type="button" class="ori-chip" data-ori-q="Tarifs coaching VIP">Tarifs coaching</button>
+          <button type="button" class="ori-chip" data-ori-q="Trouver un centre">Trouver un centre</button>
+        </div>
+
+        <form id="assistant-form" class="assistant-form">
+          <input type="text" id="assistant-input" maxlength="400" placeholder="Posez une question sur une langue, un exercice, un défi…" />
+          <button type="submit" class="btn btn-accent btn-sm">Envoyer</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- BANDEAU CONSENTEMENT GA4 -->
+    <div id="consent-banner" class="consent-banner hidden" role="dialog" aria-modal="false" aria-labelledby="consent-title">
+      <div class="consent-text">
+        <strong id="consent-title">Mesure d’audience</strong>
+        <p>
+          OriLing utilise Google Analytics 4 de manière statistique pour améliorer nos parcours. Aucun mot de passe ni information personnelle n'est collecté.
+          <button type="button" class="link-btn" id="consent-more">En savoir plus</button>
+        </p>
+      </div>
+      <div class="consent-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="consent-refuse">Refuser</button>
+        <button type="button" class="btn btn-primary btn-sm" id="consent-accept">Accepter</button>
+      </div>
+    </div>
+
+    <!-- MODALE / LIGHTBOX -->
+    <div id="oriling-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+      <div class="modal-panel">
+        <div class="modal-head">
+          <h3 id="modal-heading">Ori<span class="accent-coral">L</span>ing</h3>
+          <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Fermer la boîte de dialogue">
+            <svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div id="modal-content"></div>
+      </div>
+    </div>
+  </body>
+</html>
